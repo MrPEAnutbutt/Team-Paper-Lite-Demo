@@ -19,7 +19,6 @@
 | --- | --- | --- | --- |
 | [demo-publicbrand-foodsafety-full.pdf](./papers/demo-publicbrand-foodsafety-full.pdf) | 区域公用品牌与农产品质量安全 | 城市-品类-年份 DiD，高维固定效应 | 完整版 |
 | [demo-publicbrand-org-upgrading-lite.pdf](./papers/demo-publicbrand-org-upgrading-lite.pdf) | 农产品公用品牌与食品价值链的组织升级 | 交错处理的城市-品类事件研究 | 精简版 |
-| [demo-supplychain-patents-full.pdf](./papers/demo-supplychain-patents-full.pdf) | 2018 年供应链创新试点与城市专利活动 | 城市-年份 DiD，结合政策文本强度 | 完整版 |
 
 **版本说明。** *完整版（Full）*运行完整的拓展与稳健性轮次；*精简版（Lite）*
 只运行单一冠军设定。两者均由同一条流水线产出。

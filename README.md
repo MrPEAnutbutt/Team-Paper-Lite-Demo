@@ -20,7 +20,6 @@ All files live in [`papers/`](./papers) and are prefixed with `demo-`.
 | --- | --- | --- | --- |
 | [demo-publicbrand-foodsafety-full.pdf](./papers/demo-publicbrand-foodsafety-full.pdf) | Regional public brands and agricultural food safety | City-category-year DiD, high-dimensional FE | Full |
 | [demo-publicbrand-org-upgrading-lite.pdf](./papers/demo-publicbrand-org-upgrading-lite.pdf) | Public agricultural brands and organizational upgrading of food value chains | Staggered city-category event study | Lite |
-| [demo-supplychain-patents-full.pdf](./papers/demo-supplychain-patents-full.pdf) | The 2018 supply-chain-innovation pilot and city patent activity | City-year DiD with policy-text intensity | Full |
 
 **Editions.** *Full* papers run the complete extension and robustness rounds;
 *Lite* papers run a single champion specification. Both are produced by the
